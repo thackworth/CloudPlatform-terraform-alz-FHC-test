@@ -1,0 +1,20 @@
+{
+  "type": "Microsoft.Authorization/policyAssignments",
+  "apiVersion": "2022-06-01",
+  "name": "Inherit-ResourceGrpTags",
+  "dependsOn": [],
+  "identity": {
+    "type": "SystemAssigned"
+  },
+  "properties": {
+    "description": "This policy initiative is a group of policies that will inherit tags from resource groups to resources deployed into those resource groups. This helps ensure that all resources have the appropriate tags for cost management, billing, and organization.",
+    "displayName": "Inherit resource group tags",
+    "policyDefinitionId": "/providers/Microsoft.Management/managementGroups/placeholder/providers/Microsoft.Authorization/policySetDefinitions/Inherit-ResourceGroupTags",
+    "enforcementMode": "Default",
+    "nonComplianceMessages": [],
+    "parameters": {},
+    "scope": "/providers/Microsoft.Management/managementGroups/placeholder",
+    "notScopes": []
+  },
+  "location": "${default_location}"
+}

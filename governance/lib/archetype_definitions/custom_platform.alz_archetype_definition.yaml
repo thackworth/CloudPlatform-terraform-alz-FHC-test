@@ -1,0 +1,8 @@
+---
+name: custom_platform
+policy_assignments:
+  - "DenyAction-DeleteUAMIAMA"
+  - "Enable-AUM-CheckUpdates"
+policy_definitions:
+policy_set_definitions:
+role_definitions:

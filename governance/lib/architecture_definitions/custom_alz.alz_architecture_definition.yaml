@@ -1,0 +1,86 @@
+---
+name: custom_alz
+management_groups:
+  - id: ifebp-root
+    display_name: ifebp
+    archetypes:
+      - custom_root
+    parent_id: null
+    exists: false
+
+  - id: ifebp-landingzones
+    display_name: Landing Zones
+    archetypes:
+      - custom_landing_zones
+    parent_id: ifebp-root
+    exists: false
+
+  - id: ifebp-private
+    display_name: Private
+    archetypes:
+      - custom_private
+    parent_id: ifebp-landingzones
+    exists: false
+
+  - id: ifebp-public
+    display_name: Public
+    archetypes:
+      - custom_public
+    parent_id: ifebp-landingzones
+    exists: false
+
+  - id: ifebp-sandbox
+    display_name: Sandbox
+    archetypes:
+      - sandbox
+    parent_id: ifebp-root
+    exists: false
+
+  - id: ifebp-decommissioned
+    display_name: Decommissioned
+    archetypes:
+      - decommissioned
+    parent_id: ifebp-root
+    exists: false
+
+  - id: ifebp-newsubs
+    display_name: New Subscriptions
+    archetypes:
+      - decommissioned
+    parent_id: ifebp-root
+    exists: false
+
+  - id: ifebp-platform
+    display_name: Platform
+    archetypes:
+      - custom_platform
+    parent_id: ifebp-root
+    exists: false
+
+  - id: ifebp-identity
+    display_name: Identity
+    archetypes:
+      - custom_identity
+    parent_id: ifebp-platform
+    exists: false
+
+  - id: ifebp-connectivity
+    display_name: Connectivity
+    archetypes:
+      - custom_connectivity
+    parent_id: ifebp-platform
+    exists: false
+
+  - id: ifebp-management
+    display_name: Management
+    archetypes:
+      - custom_management
+    parent_id: ifebp-platform
+    exists: false
+
+#  - id: ifebp-security
+#   display_name: Security
+#    archetypes:
+#     - security
+#    parent_id: ifebp-platform
+#    exists: false

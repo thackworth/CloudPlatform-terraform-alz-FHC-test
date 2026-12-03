@@ -1,0 +1,29 @@
+{
+  "type": "Microsoft.Authorization/policyAssignments",
+  "apiVersion": "2022-06-01",
+  "name": "Deny-LogAnalytics",
+  "dependsOn": [],
+  "properties": {
+    "description": "Denies deployment of Log Analytics Workspaces outside of the centralized management subscription.",
+    "displayName": "Deny Log Analytics Workspace deployment",
+    "policyDefinitionId": "/providers/Microsoft.Authorization/policyDefinitions/6c112d4e-5bc7-47ae-a041-ea2d9dccd749",
+    "definitionVersion": "2.*.*",
+    "enforcementMode": "Default",
+    "nonComplianceMessages": [
+      {
+        "message": "Log Analytics Workspaces must be deployed only in the designated centralized management subscription."
+      }
+    ],
+    "parameters": {
+      "listOfResourceTypesNotAllowed": {
+        "value": [
+          "Microsoft.OperationalInsights/workspaces"
+        ]
+      }
+    },
+    "scope": "/providers/Microsoft.Management/managementGroups/placeholder",
+    "notScopes": [ "/providers/Microsoft.Management/managementGroups/ifebp-management"
+                 ]
+  },
+  "location": "${default_location}"
+}
